@@ -11,6 +11,7 @@ hi there
 10. item3
 
 ``` c++
-int main (void {
+int main (void) {
 }
 ```
+
